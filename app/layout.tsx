@@ -22,16 +22,17 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Saurav Singh (Saurav Gariya) — Full-Stack Software Engineer",
+  title: "Saurav Singh — Software Engineer",
   description:
-    "Portfolio of Saurav Singh (Saurav Gariya), Full-Stack Software Engineer & MCA Student at Graphic Era Hill University building reliable, scalable web applications, AI-powered systems, and distributed architectures.",
+    "Portfolio of Saurav Singh, Software Developer & MCA Student at Graphic Era Hill University building reliable, scalable web applications, AI-powered systems, and distributed architectures.",
   keywords: [
     "Saurav Singh",
-    "Saurav Gariya",
-    "Full-Stack Engineer",
+    "Full-Stack Developer",
     "Software Engineer",
     "MERN Stack Developer",
+    "Backend Developer",
     "Next.js",
+    "FastAPI",
     "React",
     "Node.js",
     "Python",
@@ -39,16 +40,16 @@ export const metadata: Metadata = {
     "Graphic Era Hill University",
     "Dehradun",
   ],
-  authors: [{ name: "Saurav Singh (Saurav Gariya)", url: "https://github.com/sauravgariya17" }],
+  authors: [{ name: "Saurav Singh ", url: "https://github.com/sauravgariya17" }],
   openGraph: {
-    title: "Saurav Singh (Saurav Gariya) — Full-Stack Software Engineer",
+    title: "Saurav Singh — Software Engineer",
     description:
-      "Full-Stack Software Engineer building reliable, scalable web applications, AI-powered platforms, and distributed systems.",
+      "Software Engineer building reliable, scalable web applications, AI-powered platforms, and distributed systems.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Saurav Singh (Saurav Gariya) — Full-Stack Software Engineer",
+    title: "Saurav Singh — Software Engineer",
     description:
       "Full-Stack Software Engineer building reliable, scalable web applications and distributed systems.",
   },

@@ -150,11 +150,11 @@ const PROFILE = {
   name: "Saurav Singh",
   alias: "Saurav Gariya",
   monogram: "SG",
-  role: "Full-Stack Software Engineer",
+  role: "Software Engineer",
   headline:
-    "Full-Stack Software Engineer building reliable, scalable web applications and distributed systems.",
+    "Software Engineer building reliable, scalable web applications and distributed systems.",
   subHeadline:
-    "MCA candidate at Graphic Era Hill University (9.00 SGPA) & former Machine Learning Intern at Prodigy InfoTech. Combining strong Data Structures & Algorithms fundamentals with modern MERN, Next.js, and Python/ML engineering.",
+    "MCA candidate at Graphic Era Hill University & former Machine Learning Intern at Prodigy InfoTech. Combining strong Data Structures & Algorithms fundamentals with modern MERN, Next.js, and Python/ML engineering.",
   status: "Available for Full-time Roles & Internships",
   location: "Dehradun, India · Open to Remote & Relocation",
   email: "sauravgariya040@gmail.com",
@@ -172,7 +172,7 @@ const PROFILE = {
 const PROJECTS: Project[] = [
   {
     id: "women-safety-system",
-    title: "Smart Women Safety, Emergency & Community Support System",
+    title: "CampusSakhi- Smart Women Safety, Emergency & Community Support System",
     category: "Full-Stack",
     badge: "Flagship MERN",
     featured: true,
