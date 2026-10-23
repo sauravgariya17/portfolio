@@ -579,32 +579,11 @@ const TIMELINE: TimelineItem[] = [
     ],
     tags: ["DSA", "Full-Stack MERN", "DBMS", "Operating Systems", "Computer Networks"],
   },
-  {
-    id: "bsc-uou",
-    type: "education",
-    roleOrDegree: "Bachelor of Science — B.Sc. (PCM)",
-    organization: "Uttarakhand Open University",
-    location: "Uttarakhand, India",
-    period: "Completed",
-    badge: "Undergraduate",
-    description:
-      "Completed undergraduate studies in Physics, Chemistry, and Mathematics, building a rigorous analytical, quantitative, and mathematical problem-solving foundation.",
-    highlights: [
-      "Developed strong mathematical maturity in Calculus, Linear Algebra, Differential Equations, and Analytical Physics.",
-      "Transitioned quantitative reasoning into algorithmic problem-solving and software development.",
-    ],
-    tags: ["Mathematics", "Analytical Problem Solving", "Quantitative Logic"],
-  },
+  
 ];
 
 const CERTIFICATIONS: CertificationItem[] = [
-  {
-    id: "oci-ai",
-    title: "OCI AI Foundations Associate",
-    issuer: "Oracle Cloud Infrastructure",
-    year: "2026",
-    skills: ["Cloud AI", "Machine Learning", "Deep Learning", "GenAI Foundations"],
-  },
+  
   {
     id: "nptel-python",
     title: "The Joy of Computing Using Python",
