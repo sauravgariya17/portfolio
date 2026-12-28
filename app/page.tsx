@@ -171,6 +171,47 @@ const PROFILE = {
 
 const PROJECTS: Project[] = [
   {
+    id: "wayfinder-ai",
+    title: "WAYFINDER AI — Intelligent Travel Planning & Route Platform",
+    category: "AI & ML",
+    badge: "Flagship AI + Full-Stack",
+    featured: true,
+    freeTierHosted: true,
+    problemSummary:
+      "Travelers juggling fragmented apps struggle to coordinate AI-generated itineraries, realistic route ordering, live weather advisories, exact budgets, and group collaboration in one workspace.",
+    solutionSummary:
+      "Engineered a modular full-stack AI travel companion for Indian destinations (with worldwide extensibility) uniting an AI Trip Architect, interactive route optimization, weather-aware planning, Decimal budget tracking, and group collaboration.",
+    achievements: [
+      "Built a FastAPI + SQLAlchemy 2.x + Alembic backend on Neon PostgreSQL with Argon2 hashing, short-lived JWT access tokens, rotating refresh tokens, and owner/editor/viewer RBAC.",
+      "Integrated a pluggable AI Trip Architect (Gemini/OpenAI with Pydantic-validated JSON schemas and catalog-grounded fallback) alongside an AI Travel Assistant with persistent chat sessions.",
+      "Developed a React 19 + Vite frontend (18+ pages) featuring Leaflet + OpenStreetMap/OSRM routing with nearest-neighbor optimization, Open-Meteo 7-day weather advisories, Recharts budget analytics, and travel journals.",
+    ],
+    architectureNotes: {
+      frontend:
+        "React 19 + Vite SPA with React Router, Leaflet interactive route maps, Recharts budget visualizations, and Lucide icons across 18+ pages.",
+      backend:
+        "Python FastAPI REST API with Pydantic v2 validation, rate limiting, Argon2 + JWT refresh-token rotation, and pluggable AI/Maps/Weather service adapters.",
+      database:
+        "Neon PostgreSQL via psycopg & SQLAlchemy 2.x managed with Alembic migrations, Decimal/Numeric money precision, and isolated SQLite for Pytest.",
+      highlights:
+        "14 modular domains covering destination discovery (36+ seeded Indian destinations across 10 states), OSRM routing, Open-Meteo forecasts, group voting, and admin moderation.",
+    },
+    techStack: [
+      "React 19",
+      "Vite",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "Alembic",
+      "Leaflet & OSRM",
+      "Gemini / OpenAI",
+      "JWT + Argon2",
+      "Docker",
+    ],
+    liveUrl: "https://wayfinder-ai-theta.vercel.app/",
+    repoUrl: "https://github.com/sauravgariya17/WAYFINDER-AI",
+  },
+  {
     id: "women-safety-system",
     title: "CampusSakhi- Smart Women Safety, Emergency & Community Support System",
     category: "Full-Stack",
@@ -201,7 +242,7 @@ const PROJECTS: Project[] = [
       "JWT Auth",
       "Tailwind CSS",
     ],
-    liveUrl: "https://github.com/sauravgariya17/A-Smart-Women-Safety-Emergency-Community-Support-System",
+    liveUrl: "https://campus-sakhi-smart-women-safety-and.vercel.app/",
     repoUrl:
       "https://github.com/sauravgariya17/A-Smart-Women-Safety-Emergency-Community-Support-System",
   },
@@ -772,7 +813,8 @@ function InteractiveTerminal() {
       case "projects --top":
         output = (
           <ul className="space-y-1 text-xs text-zinc-300">
-            <li>• <strong className="text-zinc-100">Smart Women Safety System</strong> — MERN Stack, Real-Time SOS & Community Support</li>
+            <li>• <strong className="text-zinc-100">WAYFINDER AI</strong> — FastAPI, React 19, PostgreSQL, AI Trip Architect &amp; OSRM Routing</li>
+            <li>• <strong className="text-zinc-100">CampusSakhi (Women Safety System)</strong> — Full-Stack, Real-Time SOS & Community Support</li>
             <li>• <strong className="text-zinc-100">AI Smart Hostel Management</strong> — Python, Flask, MySQL, NLP Chatbot & Classifier</li>
             <li>• <strong className="text-zinc-100">Online Voting System</strong> — Next.js, React, MongoDB, NextAuth</li>
             <li>• <strong className="text-zinc-100">Phishing Email Detector</strong> — Python, NLP, Scikit-learn, React</li>
